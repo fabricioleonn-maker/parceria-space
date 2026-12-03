@@ -199,26 +199,26 @@
     <!-- AS 4 METAS DE PRODUÇÃO + EXEMPLO DE DISTRIBUIÇÃO DIÁRIA -->
     <section>
       <div class="mb-4">
-        <h2 class="text-xl font-extrabold text-slate-900">As 4 Metas de Produção Semanal & Repasse Líquido</h2>
-        <p class="text-sm text-slate-500">Clique em qualquer meta abaixo para carregar no simulador detalhado (já com combustível abatido)</p>
+        <h2 class="text-xl font-extrabold text-slate-900">As 4 Metas Realistas de Produção (Teto Máximo de 2 Saídas/Dia)</h2>
+        <p class="text-sm text-slate-500">Veja como aumentar seus ganhos destravando os Sábados (e 1 Domingo opcional no mês), sem nunca precisar fazer 3 saídas no dia</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
 
-        <!-- META 1: 6 SAÍDAS/SEMANA -->
-        <div onclick="applyMeta(6, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-orange-500 transition card-shadow flex flex-col justify-between group">
+        <!-- META 1: 24 SAÍDAS/MÊS -->
+        <div onclick="applyMeta(24, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-orange-500 transition card-shadow flex flex-col justify-between group">
           <div>
             <div class="flex items-center justify-between mb-2">
-              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-slate-100 text-slate-700">Meta 1</span>
+              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-slate-100 text-slate-700">Meta 1 • Básica</span>
               <span class="text-xs font-bold text-slate-500">24 saídas/mês</span>
             </div>
             <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-[#ee4d2d] transition">6 Saídas / Semana</h3>
-            <p class="text-xs text-slate-500 font-medium">Média: <strong>1,09 saída por dia</strong></p>
+            <p class="text-xs text-slate-500 font-medium">Escala: <strong>1 Sáb Sim / 1 Não (22 dias)</strong></p>
 
             <div class="mt-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] space-y-1.5">
-              <p class="font-bold text-slate-700">Exemplo na Semana c/ Sábado:</p>
+              <p class="font-bold text-slate-700">Semana c/ Sábado (6 saídas):</p>
               <p class="text-slate-600">Seg <b>1</b> • Ter <b>1</b> • Qua <b>1</b> • Qui <b>1</b> • Sex <b>1</b> • Sáb <b>1</b></p>
-              <p class="font-bold text-slate-700 pt-1 border-t border-slate-200">Semana de Folga no Sábado:</p>
+              <p class="font-bold text-slate-700 pt-1 border-t border-slate-200">Semana Folga Sáb (6 saídas):</p>
               <p class="text-slate-600">Seg <b>2</b> • Ter <b>1</b> • Qua <b>1</b> • Qui <b>1</b> • Sex <b>1</b></p>
             </div>
 
@@ -235,23 +235,23 @@
           </div>
         </div>
 
-        <!-- META 2: 9 SAÍDAS/SEMANA -->
-        <div onclick="applyMeta(9, 45)" class="cursor-pointer bg-orange-50/40 rounded-2xl p-5 border-2 border-[#ee4d2d] transition card-shadow flex flex-col justify-between relative group">
+        <!-- META 2: 36 SAÍDAS/MÊS -->
+        <div onclick="applyMeta(36, 45)" class="cursor-pointer bg-orange-50/40 rounded-2xl p-5 border-2 border-[#ee4d2d] transition card-shadow flex flex-col justify-between relative group">
           <div class="absolute -top-3 right-4 bg-[#ee4d2d] text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
             Padrão Recomendado
           </div>
           <div>
             <div class="flex items-center justify-between mb-2">
-              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-orange-100 text-orange-800">Meta 2</span>
+              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-orange-100 text-orange-800">Meta 2 • Padrão</span>
               <span class="text-xs font-bold text-orange-700">36 saídas/mês</span>
             </div>
             <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-[#ee4d2d] transition">9 Saídas / Semana</h3>
-            <p class="text-xs text-slate-600 font-medium">Média: <strong>1,64 saída por dia</strong></p>
+            <p class="text-xs text-slate-600 font-medium">Escala: <strong>1 Sáb Sim / 1 Não (22 dias)</strong></p>
 
             <div class="mt-3 p-2.5 rounded-xl bg-white border border-orange-200 text-[11px] space-y-1.5">
-              <p class="font-bold text-slate-800">Exemplo na Semana c/ Sábado:</p>
+              <p class="font-bold text-slate-800">Semana c/ Sábado (9 saídas):</p>
               <p class="text-slate-600">Seg <b>2</b> • Ter <b>1</b> • Qua <b>2</b> • Qui <b>1</b> • Sex <b>2</b> • Sáb <b>1</b></p>
-              <p class="font-bold text-slate-800 pt-1 border-t border-orange-100">Semana de Folga no Sábado:</p>
+              <p class="font-bold text-slate-800 pt-1 border-t border-orange-100">Semana Folga Sáb (9 saídas):</p>
               <p class="text-slate-600">Seg <b>2</b> • Ter <b>2</b> • Qua <b>2</b> • Qui <b>1</b> • Sex <b>2</b></p>
             </div>
 
@@ -268,63 +268,62 @@
           </div>
         </div>
 
-        <!-- META 3: 12 SAÍDAS/SEMANA -->
-        <div onclick="applyMeta(12, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-emerald-500 transition card-shadow flex flex-col justify-between group">
+        <!-- META 3: 44 SAÍDAS/MÊS (TODOS OS SÁBADOS) -->
+        <div onclick="applyMeta(44, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-emerald-500 transition card-shadow flex flex-col justify-between group">
           <div>
             <div class="flex items-center justify-between mb-2">
-              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800">Meta 3</span>
-              <span class="text-xs font-bold text-emerald-700">48 saídas/mês</span>
+              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800">Meta 3 • Todos Sáb</span>
+              <span class="text-xs font-bold text-emerald-700">44 saídas/mês</span>
             </div>
-            <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-emerald-600 transition">12 Saídas / Semana</h3>
-            <p class="text-xs text-slate-500 font-medium">Média: <strong>2,18 saídas por dia</strong></p>
+            <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-emerald-600 transition">11 Saídas / Semana</h3>
+            <p class="text-xs text-emerald-700 font-semibold">Escala: <strong>Todos os 4 Sábados (24 dias)</strong></p>
 
             <div class="mt-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] space-y-1.5">
-              <p class="font-bold text-slate-700">Exemplo na Semana c/ Sábado:</p>
-              <p class="text-slate-600">Seg <b>2</b> • Ter <b>2</b> • Qua <b>2</b> • Qui <b>2</b> • Sex <b>2</b> • Sáb <b>2</b></p>
-              <p class="font-bold text-slate-700 pt-1 border-t border-slate-200">Semana de Folga no Sábado:</p>
-              <p class="text-slate-600">Seg <b>3</b> • Ter <b>2</b> • Qua <b>3</b> • Qui <b>2</b> • Sex <b>2</b></p>
+              <p class="font-bold text-slate-700">Todas as 4 Semanas (11/sem):</p>
+              <p class="text-slate-600">Seg <b>2</b> • Ter <b>2</b> • Qua <b>2</b> • Qui <b>2</b> • Sex <b>2</b> • Sáb <b>1</b></p>
+              <p class="text-emerald-700 font-semibold pt-1 border-t border-slate-200">✓ Tarde livre todos os sábados + Domingos livres</p>
             </div>
 
             <div class="my-4 py-3 border-y border-slate-100 space-y-1 text-xs">
-              <div class="flex justify-between text-slate-600"><span>Bruto (48×280):</span><b class="text-slate-900">R$ 13.440,00</b></div>
-              <div class="flex justify-between text-rose-600"><span>Taxas + Aluguel:</span><span>- R$ 3.922,00</span></div>
-              <div class="flex justify-between text-amber-700"><span>Combustível est.:</span><span>- R$ 2.160,00</span></div>
+              <div class="flex justify-between text-slate-600"><span>Bruto (44×280):</span><b class="text-slate-900">R$ 12.320,00</b></div>
+              <div class="flex justify-between text-rose-600"><span>Taxas + Aluguel:</span><span>- R$ 3.866,00</span></div>
+              <div class="flex justify-between text-amber-700"><span>Combustível est.:</span><span>- R$ 1.980,00</span></div>
             </div>
           </div>
 
           <div>
             <p class="text-[11px] uppercase font-bold text-emerald-700">Repasse Líquido Final:</p>
-            <p class="text-2xl font-black text-emerald-600">R$ 7.358<span class="text-xs font-normal text-slate-500">,00</span></p>
+            <p class="text-2xl font-black text-emerald-600">R$ 6.474<span class="text-xs font-normal text-slate-500">,00</span></p>
           </div>
         </div>
 
-        <!-- META 4: 15 SAÍDAS/SEMANA -->
-        <div onclick="applyMeta(15, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-indigo-500 transition card-shadow flex flex-col justify-between group">
+        <!-- META 4: 50 SAÍDAS/MÊS (TODOS OS SÁBADOS + 1 DOMINGO) -->
+        <div onclick="applyMeta(50, 45)" class="cursor-pointer bg-white rounded-2xl p-5 border-2 border-slate-200 hover:border-indigo-500 transition card-shadow flex flex-col justify-between group">
           <div>
             <div class="flex items-center justify-between mb-2">
-              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800">Meta 4</span>
-              <span class="text-xs font-bold text-indigo-700">60 saídas/mês</span>
+              <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800">Meta 4 • Máxima</span>
+              <span class="text-xs font-bold text-indigo-700">50 saídas/mês</span>
             </div>
-            <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-indigo-600 transition">15 Saídas / Semana</h3>
-            <p class="text-xs text-slate-500 font-medium">Média: <strong>2,73 saídas por dia</strong></p>
+            <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-indigo-600 transition">12,5 Saídas / Sem</h3>
+            <p class="text-xs text-indigo-700 font-semibold">Escala: <strong>Todos Sáb + 1 Dom/mês (25 dias)</strong></p>
 
             <div class="mt-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] space-y-1.5">
-              <p class="font-bold text-slate-700">Exemplo na Semana c/ Sábado:</p>
-              <p class="text-slate-600">Seg <b>3</b> • Ter <b>2</b> • Qua <b>3</b> • Qui <b>2</b> • Sex <b>3</b> • Sáb <b>2</b></p>
-              <p class="font-bold text-slate-700 pt-1 border-t border-slate-200">Semana de Folga no Sábado:</p>
-              <p class="text-slate-600">Seg <b>3</b> • Ter <b>3</b> • Qua <b>3</b> • Qui <b>3</b> • Sex <b>3</b></p>
+              <p class="font-bold text-slate-700">3 Semanas Normais (12/sem):</p>
+              <p class="text-slate-600">Seg a Sáb: <b>2 saídas/dia</b> (Dom Folga)</p>
+              <p class="font-bold text-indigo-800 pt-1 border-t border-slate-200">1 Semana c/ Super Domingo (14):</p>
+              <p class="text-slate-600">Seg a Sáb <b>2/dia</b> + 1 Dom <b>2 saídas</b></p>
             </div>
 
             <div class="my-4 py-3 border-y border-slate-100 space-y-1 text-xs">
-              <div class="flex justify-between text-slate-600"><span>Bruto (60×280):</span><b class="text-slate-900">R$ 16.800,00</b></div>
-              <div class="flex justify-between text-rose-600"><span>Taxas + Aluguel:</span><span>- R$ 4.090,00</span></div>
-              <div class="flex justify-between text-amber-700"><span>Combustível est.:</span><span>- R$ 2.700,00</span></div>
+              <div class="flex justify-between text-slate-600"><span>Bruto (50×280):</span><b class="text-slate-900">R$ 14.000,00</b></div>
+              <div class="flex justify-between text-rose-600"><span>Taxas + Aluguel:</span><span>- R$ 3.950,00</span></div>
+              <div class="flex justify-between text-amber-700"><span>Combustível est.:</span><span>- R$ 2.250,00</span></div>
             </div>
           </div>
 
           <div>
             <p class="text-[11px] uppercase font-bold text-indigo-700">Repasse Líquido Final:</p>
-            <p class="text-2xl font-black text-indigo-600">R$ 10.010<span class="text-xs font-normal text-slate-500">,00</span></p>
+            <p class="text-2xl font-black text-indigo-600">R$ 7.800<span class="text-xs font-normal text-slate-500">,00</span></p>
           </div>
         </div>
 
@@ -334,40 +333,40 @@
     <!-- TABELA COMPARATIVA OFICIAL DAS 4 METAS -->
     <section class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow">
       <h2 class="text-lg font-extrabold text-slate-900 mb-1">Demonstrativo Comparativo de Fechamento Mensal (Ciclo 4 Semanas)</h2>
-      <p class="text-xs text-slate-500 mb-4">Ordem real do extrato de fechamento: Faturamento Bruto ➔ Descontos Operacionais + Combustível Adiantado ➔ Repasse Líquido na Conta</p>
+      <p class="text-xs text-slate-500 mb-4">Sem nunca ultrapassar 2 saídas no dia • Combustível adiantado pela Space e abatido antes do Repasse Líquido</p>
 
       <div class="overflow-x-auto">
         <table class="w-full text-sm border-collapse">
           <thead>
             <tr class="bg-slate-100 text-slate-700 text-xs uppercase border-b border-slate-200">
               <th class="py-3 px-4 text-left">Item do Fechamento</th>
-              <th class="py-3 px-4 text-right">Meta 1 (6/sem)</th>
-              <th class="py-3 px-4 text-right bg-orange-50 text-orange-900">Meta 2 (9/sem)</th>
-              <th class="py-3 px-4 text-right">Meta 3 (12/sem)</th>
-              <th class="py-3 px-4 text-right">Meta 4 (15/sem)</th>
+              <th class="py-3 px-4 text-right">Meta 1 (24/mês)<br><span class="text-[10px] font-normal text-slate-500">1 Sáb Sim / 1 Não</span></th>
+              <th class="py-3 px-4 text-right bg-orange-50 text-orange-900">Meta 2 (36/mês)<br><span class="text-[10px] font-normal text-orange-700">1 Sáb Sim / 1 Não</span></th>
+              <th class="py-3 px-4 text-right">Meta 3 (44/mês)<br><span class="text-[10px] font-normal text-emerald-700">Todos os Sábados</span></th>
+              <th class="py-3 px-4 text-right">Meta 4 (50/mês)<br><span class="text-[10px] font-normal text-indigo-700">Todos Sáb + 1 Dom</span></th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-xs md:text-sm">
             <tr>
-              <td class="py-3 px-4 font-semibold text-slate-700">Saídas no Ciclo (4 semanas / 22 dias)</td>
-              <td class="py-3 px-4 text-right font-medium">24 saídas (1,09/dia)</td>
-              <td class="py-3 px-4 text-right font-bold bg-orange-50/40">36 saídas (1,64/dia)</td>
-              <td class="py-3 px-4 text-right font-medium">48 saídas (2,18/dia)</td>
-              <td class="py-3 px-4 text-right font-medium">60 saídas (2,73/dia)</td>
+              <td class="py-3 px-4 font-semibold text-slate-700">Dias Trabalhados / Ritmo Médio</td>
+              <td class="py-3 px-4 text-right font-medium">22 dias (1,09/dia)</td>
+              <td class="py-3 px-4 text-right font-bold bg-orange-50/40">22 dias (1,64/dia)</td>
+              <td class="py-3 px-4 text-right font-medium">24 dias (1,83/dia)</td>
+              <td class="py-3 px-4 text-right font-medium">25 dias (2,00/dia)</td>
             </tr>
             <tr>
               <td class="py-3 px-4 font-bold text-slate-900">(+) Faturamento Bruto Shopee (Média R$ 280/saída)</td>
               <td class="py-3 px-4 text-right font-bold text-slate-900">R$ 6.720,00</td>
               <td class="py-3 px-4 text-right font-bold text-slate-900 bg-orange-50/40">R$ 10.080,00</td>
-              <td class="py-3 px-4 text-right font-bold text-slate-900">R$ 13.440,00</td>
-              <td class="py-3 px-4 text-right font-bold text-slate-900">R$ 16.800,00</td>
+              <td class="py-3 px-4 text-right font-bold text-slate-900">R$ 12.320,00</td>
+              <td class="py-3 px-4 text-right font-bold text-slate-900">R$ 14.000,00</td>
             </tr>
             <tr class="text-rose-600">
               <td class="py-2.5 px-4">(-) Comissão Space (5% sobre o bruto)</td>
               <td class="py-2.5 px-4 text-right">- R$ 336,00</td>
               <td class="py-2.5 px-4 text-right bg-orange-50/40">- R$ 504,00</td>
-              <td class="py-2.5 px-4 text-right">- R$ 672,00</td>
-              <td class="py-2.5 px-4 text-right">- R$ 840,00</td>
+              <td class="py-2.5 px-4 text-right">- R$ 616,00</td>
+              <td class="py-2.5 px-4 text-right">- R$ 700,00</td>
             </tr>
             <tr class="text-rose-600">
               <td class="py-2.5 px-4">(-) Taxa Administrativa Space (Fixo)</td>
@@ -387,15 +386,15 @@
               <td class="py-2.5 px-4">(-) Combustível Fornecido pela Space (~R$ 45/saída)</td>
               <td class="py-2.5 px-4 text-right font-semibold">- R$ 1.080,00</td>
               <td class="py-2.5 px-4 text-right font-semibold bg-orange-50/40">- R$ 1.620,00</td>
-              <td class="py-2.5 px-4 text-right font-semibold">- R$ 2.160,00</td>
-              <td class="py-2.5 px-4 text-right font-semibold">- R$ 2.700,00</td>
+              <td class="py-2.5 px-4 text-right font-semibold">- R$ 1.980,00</td>
+              <td class="py-2.5 px-4 text-right font-semibold">- R$ 2.250,00</td>
             </tr>
             <tr class="bg-emerald-50/80 border-t-2 border-emerald-500">
               <td class="py-4 px-4 font-extrabold text-emerald-900">(=) REPASSE LÍQUIDO FINAL AO PARCEIRO</td>
               <td class="py-4 px-4 text-right font-black text-base text-emerald-700">R$ 2.054,00</td>
               <td class="py-4 px-4 text-right font-black text-lg text-emerald-700 bg-emerald-100/70">R$ 4.706,00</td>
-              <td class="py-4 px-4 text-right font-black text-base text-emerald-700">R$ 7.358,00</td>
-              <td class="py-4 px-4 text-right font-black text-base text-emerald-700">R$ 10.010,00</td>
+              <td class="py-4 px-4 text-right font-black text-base text-emerald-700">R$ 6.474,00</td>
+              <td class="py-4 px-4 text-right font-black text-base text-emerald-700">R$ 7.800,00</td>
             </tr>
           </tbody>
         </table>
@@ -409,11 +408,11 @@
         <div>
           <span class="px-2.5 py-1 rounded bg-orange-500/30 text-orange-300 text-xs font-semibold">Calculadora de Fechamento</span>
           <h2 class="text-xl font-bold mt-1">Simulador Personalizado Shopee (Fiorino)</h2>
-          <p class="text-xs text-slate-400">Ajuste a quantidade de saídas por semana e o consumo médio de combustível</p>
+          <p class="text-xs text-slate-400">Simule sua produção mensal respeitando o limite realista de até 2 saídas por dia</p>
         </div>
         <div class="text-right">
-          <span class="text-xs text-slate-400">Média por dia trabalhado (5,5 dias/sem):</span>
-          <p id="avgPerDayHeader" class="text-2xl font-black text-orange-400">1,64 saídas/dia</p>
+          <span class="text-xs text-slate-400">Escala necessária estimada:</span>
+          <p id="avgPerDayHeader" class="text-xl font-black text-orange-400">1 Sáb Sim / 1 Não (1,64/dia)</p>
         </div>
       </div>
 
@@ -423,12 +422,12 @@
         <div class="lg:col-span-6 space-y-6">
           <div>
             <div class="flex justify-between items-center mb-1.5">
-              <label class="text-sm font-bold text-slate-700">Saídas por Semana</label>
-              <span id="weeklyTripsLabel" class="text-base font-extrabold text-[#ee4d2d] bg-orange-50 px-3 py-0.5 rounded-lg border border-orange-200">9 saídas/sem (36/mês)</span>
+              <label class="text-sm font-bold text-slate-700">Total de Saídas no Mês (4 Semanas)</label>
+              <span id="monthlyTripsLabel" class="text-base font-extrabold text-[#ee4d2d] bg-orange-50 px-3 py-0.5 rounded-lg border border-orange-200">36 saídas/mês (9/sem)</span>
             </div>
-            <input type="range" id="weeklyTripsSlider" min="5" max="18" step="1" value="9" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <input type="range" id="monthlyTripsSlider" min="20" max="50" step="1" value="36" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
             <div class="flex justify-between text-[11px] text-slate-400 mt-1">
-              <span>6 (Básico)</span><span>9 (Padrão)</span><span>12 (Forte)</span><span>15+ (Máximo)</span>
+              <span>24 (Básico)</span><span>36 (Padrão)</span><span>44 (Todos Sáb)</span><span>50 (Sáb + 1 Dom)</span>
             </div>
           </div>
 
@@ -443,7 +442,7 @@
 
           <!-- SUGESTÃO AUTOMÁTICA DE ESCALA SEMANAL -->
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Ritmo Semanal Sugerido para essa Meta:</p>
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Como Distribuir na Semana (Sem passar de 2/dia):</p>
             <p id="scheduleSuggestion" class="text-xs text-slate-700 leading-relaxed font-medium"></p>
           </div>
         </div>
@@ -525,41 +524,57 @@
     const COMMISSION_RATE = 0.05;
     const RENT_FIORINO = 3000.00;
 
-    const weeklyTripsSlider = document.getElementById("weeklyTripsSlider");
+    const monthlyTripsSlider = document.getElementById("monthlyTripsSlider");
     const fuelPerTripSlider = document.getElementById("fuelPerTripSlider");
 
     function formatBRL(val) {
       return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
     }
 
-    function getScheduleExample(w) {
-      if (w <= 6) {
-        return `• <b>Semana c/ Sábado:</b> Seg (1), Ter (1), Qua (1), Qui (1), Sex (1), Sáb (1)<br>• <b>Semana Folga Sáb:</b> Seg (2), Ter (1), Qua (1), Qui (1), Sex (1)`;
-      } else if (w <= 9) {
-        return `• <b>Semana c/ Sábado:</b> Seg (2), Ter (1), Qua (2), Qui (1), Sex (2), Sáb (1) = ${w} saídas<br>• <b>Semana Folga Sáb:</b> Seg (2), Ter (2), Qua (2), Qui (1), Sex (2)`;
-      } else if (w <= 12) {
-        return `• <b>Semana c/ Sábado:</b> Seg (2), Ter (2), Qua (2), Qui (2), Sex (2), Sáb (2) = 2/dia<br>• <b>Semana Folga Sáb:</b> Seg (3), Ter (2), Qua (3), Qui (2), Sex (2)`;
+    function getScheduleInfo(m) {
+      if (m <= 26) {
+        const avg = (m / 22).toFixed(2).replace('.', ',');
+        return {
+          header: `1 Sáb Sim / 1 Não (${avg}/dia)`,
+          html: `• <b>Escala 1 Sáb Sim / 1 Não (22 dias):</b><br>• Semana c/ Sábado: Seg (1), Ter (1), Qua (1), Qui (1), Sex (1), Sáb (1)<br>• Semana Folga Sáb: Seg (2), Ter (1), Qua (1), Qui (1), Sex (1)`
+        };
+      } else if (m <= 40) {
+        const avg = (m / 22).toFixed(2).replace('.', ',');
+        return {
+          header: `1 Sáb Sim / 1 Não (${avg}/dia)`,
+          html: `• <b>Escala 1 Sáb Sim / 1 Não (22 dias):</b><br>• Semana c/ Sábado: Seg (2), Ter (1), Qua (2), Qui (1), Sex (2), Sáb (1)<br>• Semana Folga Sáb: Seg (2), Ter (2), Qua (2), Qui (1), Sex (2)`
+        };
+      } else if (m <= 48) {
+        const avg = (m / 24).toFixed(2).replace('.', ',');
+        return {
+          header: `Todos os 4 Sábados (${avg}/dia)`,
+          html: `• <b>Atuando Todos os 4 Sábados (24 dias — máx. 2/dia):</b><br>• Seg a Sex (2 saídas/dia) + Sábados (1 a 2 saídas)<br>• Todos os domingos livres de folga!`
+        };
       } else {
-        return `• <b>Semana c/ Sábado:</b> Seg (3), Ter (2), Qua (3), Qui (2), Sex (3), Sáb (2)<br>• <b>Semana Folga Sáb:</b> Seg (3), Ter (3), Qua (3), Qui (3), Sex (3)`;
+        const avg = (m / 25).toFixed(2).replace('.', ',');
+        return {
+          header: `Todos Sáb + 1 Dom (${avg}/dia)`,
+          html: `• <b>Todos os 4 Sábados + 1 Domingo no mês (25 dias — máx. 2/dia):</b><br>• 3 semanas: Seg a Sáb (2/dia = 12/sem)<br>• 1 semana especial: Seg a Sáb (2/dia) + 1 Domingo (2 saídas = 14)`
+        };
       }
     }
 
     function calculate() {
-      const weeklyTrips = parseInt(weeklyTripsSlider.value);
+      const monthlyTrips = parseInt(monthlyTripsSlider.value);
       const fuelPerTrip = parseFloat(fuelPerTripSlider.value);
 
-      const monthlyTrips = weeklyTrips * 4;
-      const avgPerDay = (weeklyTrips / 5.5).toFixed(2).replace('.', ',');
+      const weeklyAvg = (monthlyTrips / 4).toFixed(1).replace('.0', '').replace('.', ',');
+      const sched = getScheduleInfo(monthlyTrips);
 
       const gross = monthlyTrips * PRICE_PER_TRIP;
       const commission = gross * COMMISSION_RATE;
       const fuelTotal = monthlyTrips * fuelPerTrip;
       const netPayout = gross - commission - ADMIN_FEE - RENT_FIORINO - fuelTotal;
 
-      document.getElementById("weeklyTripsLabel").innerText = `${weeklyTrips} saídas/sem (${monthlyTrips}/mês)`;
+      document.getElementById("monthlyTripsLabel").innerText = `${monthlyTrips} saídas/mês (${weeklyAvg}/sem)`;
       document.getElementById("fuelPerTripLabel").innerText = `${formatBRL(fuelPerTrip)} / saída`;
-      document.getElementById("avgPerDayHeader").innerText = `${avgPerDay} saídas/dia`;
-      document.getElementById("scheduleSuggestion").innerHTML = getScheduleExample(weeklyTrips);
+      document.getElementById("avgPerDayHeader").innerText = sched.header;
+      document.getElementById("scheduleSuggestion").innerHTML = sched.html;
 
       document.getElementById("resTotalTrips").innerText = monthlyTrips;
       document.getElementById("resGross").innerText = formatBRL(gross);
@@ -580,14 +595,14 @@
       }
     }
 
-    function applyMeta(weekly, fuel) {
-      weeklyTripsSlider.value = weekly;
+    function applyMeta(monthly, fuel) {
+      monthlyTripsSlider.value = monthly;
       fuelPerTripSlider.value = fuel;
       calculate();
       document.getElementById("simuladorSection").scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
-    [weeklyTripsSlider, fuelPerTripSlider].forEach(el => el.addEventListener("input", calculate));
+    [monthlyTripsSlider, fuelPerTripSlider].forEach(el => el.addEventListener("input", calculate));
     calculate();
   </script>
 </body>
